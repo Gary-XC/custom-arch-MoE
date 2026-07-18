@@ -1,3 +1,6 @@
+## Process of LLM From Scratch
+
+
 ## Research
 How a LLM Works:
 - [LLM Token and Context Explanations](https://medium.com/thinking-sand/a-guide-to-large-language-models-for-non-techies-2b2ac152ccc8)
@@ -80,12 +83,12 @@ After each token is generated and added to the end of the sentence, the sentence
 - context is introduced using the ***attention mechanism*** that allows other tokens to pay attention to other tokens
 - the scores for each sentence are stored in a correlation matrix
     - Ex. the word `bat` pays attention to both flew and cave, given the sentence: *The "bat" flew out of the cave*
-    ![alt text](image.png)
+    ![alt text](image_assets/image.png)
         - there is a high attention score between bat and flew, as well between bat and cave
         - the transformer *knows* the most relevant tokens for *bat* is `flew` and `cave`
             - it knows that when bat is used in context with cave, that its referring to the type of bat that *flies out of caves*
     - and the word `bat` pays attention to hit and ball, given the sentence: *He hit the ball with his "bat"*
-    ![alt text](image-1.png)
+    ![alt text](image_assets/image-1.png)
         - there is a high score between bat and hit, as well between bat and ball
         - the transformer *knows* the most relevant tokens for bat is `hit` and `ball`
             - it knows that when bat is used in context with hit, that its referring to the type of bat that *hits the baseball*

@@ -1,0 +1,4 @@
+packages
+torch
+jupyter
+tiktoken
